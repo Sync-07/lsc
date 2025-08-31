@@ -1,0 +1,1448 @@
+// Enums //
+
+enum
+{
+	DIALOG_REGISTER = 1,
+	DIALOG_CREATE_CHAR, // new character creation
+	DIALOG_CHARNAME, // new character creation
+	DIALOG_CONFIRMPASS,
+	DIALOG_CARSTORAGE,
+	DIALOG_LOGIN,
+	DIALOG_GENDER,
+	DIALOG_AGE,
+	DIALOG_REFERRAL,
+	DIALOG_INTERIORS,
+	DIALOG_BUYFURNITURE1,
+	LotteryNumber,
+	GatePass,
+	DIALOG_BUYFURNITURE2,
+	DIALOG_GRAFFITICOLOR,
+	DIALOG_GRAFFITITEXT,
+	DIALOG_BUY,
+	DIALOG_EDITBUY,
+	DIALOG_EDITBUY2,
+	DIALOG_BUYCLOTHES,
+	DIALOG_PICKLOAD,
+	DIALOG_UNREADTEXTS,
+	DIALOG_ATM,
+	DIALOG_CHANGEPASS,
+	DIALOG_BUYCLOTHINGTYPE,
+	DIALOG_BUYCLOTHING,
+	DIALOG_CLOTHING,
+	DIALOG_CLOTHINGMENU,
+	DIALOG_CLOTHINGEDIT,
+	DIALOG_CLOTHINGBONE,
+	DIALOG_BUYVEHICLE,
+	DIALOG_BUYVEHICLE2,
+ 	DIALOG_BUYBOAT,
+	DIALOG_BUYAIRCRAFT,
+	DIALOG_SPAWNCAR,
+    DIALOG_DESPAWNCAR,
+    DIALOG_FINDCAR,
+	DIALOG_BIZINTERIOR,
+	DIALOG_FACTIONLOCKER,
+	DIALOG_FACTIONEQUIPMENT,
+	DIALOG_FACTIONSKINS,
+	DIALOG_HITMANCLOTHES,
+	DIALOG_MDC,
+	DIALOG_MDCWANTED,
+	DIALOG_MDCPLAYER1,
+	DIALOG_MDCPLAYER2,
+	DIALOG_MDCCHARGES,
+	DIALOG_PLAYERLOOKUP,
+	DIALOG_VEHICLELOOKUP1,
+ 	DIALOG_VEHICLELOOKUP2,
+ 	DIALOG_FACTIONPAY1,
+ 	DIALOG_FACTIONPAY2,
+ 	DIALOG_PHONEBOOK,
+ 	DIALOG_CREATEZONE,
+ 	DIALOG_KIOSK,
+ 	DIALOG_CBUG,
+ 	DIALOG_CONFIRMZONE,
+ 	DIALOG_LANDBUILD1,
+ 	DIALOG_LANDBUILD2,
+ 	DIALOG_LANDBUILDTYPE,
+ 	DIALOG_LANDMENU,
+ 	DIALOG_LANDEDITOBJECT,
+ 	DIALOG_LANDOBJECTMENU,
+ 	DIALOG_LANDOBJECTS,
+ 	DIALOG_LANDSELLALL,
+ 	DIALOG_LANDPERMS,
+ 	DIALOG_MP3PLAYER,
+ 	DIALOG_MP3MUSIC,
+ 	DIALOG_MP3RADIO,
+ 	DIALOG_MP3URL,
+ 	DIALOG_MP3RADIOGENRES,
+ 	DIALOG_MP3RADIOSUBGENRES,
+ 	DIALOG_MP3RADIORESULTS,
+ 	DIALOG_MP3RADIOSEARCH,
+ 	DIALOG_GCLOTHES,
+ 	DIALOG_GANGSTASH,
+ 	DIALOG_GANGSTASHWEAPONS1,
+	DIALOG_GANGSTASHWEAPONS2,
+	DIALOG_GANGSTASHDRUGS1,
+	DIALOG_GANGSTASHDRUGS2,
+	DIALOG_GANGSTASHAMMO1,
+	DIALOG_GANGSTASHAMMO2,
+	DIALOG_GANGSTASHMATS,
+	DIALOG_GANGSTASHCASH,
+ 	DIALOG_GANGDEPOSIT,
+ 	DIALOG_GANGWITHDRAW,
+ 	DIALOG_GANGSKINS,
+ 	DIALOG_GANGFINDCAR,
+ 	DIALOG_GANGPOINTSHOP,
+ 	DIALOG_GANGARMSDEALER,
+ 	DIALOG_GANGARMSWEAPONS,
+ 	DIALOG_GANGARMSAMMO,
+ 	DIALOG_GANGAMMOBUY,
+ 	DIALOG_GANGARMSEDIT,
+ 	DIALOG_GANGARMSPRICES,
+ 	DIALOG_GANGARMSPRICE,
+ 	DIALOG_GANGARMSDEPOSITMATS,
+	DIALOG_GANGARMSWITHDRAWMATS,
+	DIALOG_GANGAMMODEPOSITS,
+	DIALOG_GANGAMMODEPOSIT,
+	DIALOG_GANGAMMOWITHDRAWS,
+	DIALOG_GANGAMMOWITHDRAW,
+	DIALOG_GANGDRUGDEALER,
+	DIALOG_GANGDRUGSHOP,
+	DIALOG_GANGDRUGEDIT,
+	DIALOG_GANGDRUGPRICES,
+	DIALOG_GANGDRUGPRICE,
+	DIALOG_GANGDRUGBUY,
+	DIALOG_GANGDRUGDEPOSITS,
+	DIALOG_GANGDRUGDEPOSIT,
+	DIALOG_GANGDRUGWITHDRAWS,
+	DIALOG_GANGDRUGWITHDRAW,
+	DIALOG_FREENAMECHANGE,
+
+ 	DIALOG_BIZMENU,
+	DIALOG_BIZNAME,
+	DIALOG_BIZFEE,
+	DIALOG_BIZSAFE,
+	DIALOG_WITHDRAW,
+	DIALOG_DEPOSIT,
+	DIALOG_MESSAGE,
+	DIALOG_BIZLOCK,
+	DIALOG_POINTLIST,
+	DIALOG_TURFLIST,
+	DIALOG_NEWBWELCOME,
+	DIALOG_PAYCHECK,
+	//DIALOG_HELP,
+	DIALOG_TOP,
+	DIALOG_RULES,
+	DIALOG_LOCATE,
+	DIALOG_LOCATELIST1,
+	DIALOG_LOCATELIST2,
+	DIALOG_LOCATELIST3,
+	DIALOG_LOCATELISTC,
+	DIALOG_LOCATEPOINTS,
+	DIALOG_CREATEQUIZ,
+	DIALOG_DLOCKER,
+	DIALOG_DGUN,
+
+	DIALOG_ACCEPTDEATH,
+
+	// new inventory system
+	DIALOG_INV,
+	DIALOG_INV_INTERACT,
+	DIALOG_INV_NOUSE,
+	DIALOG_INV_PARAMS,
+	DIALOG_INV_GIVE,
+	DIALOG_INV_DROP
+}
+
+enum
+{
+	VEHICLE_ENGINE,
+	VEHICLE_LIGHTS,
+	VEHICLE_ALARM,
+	VEHICLE_DOORS,
+	VEHICLE_BONNET,
+	VEHICLE_BOOT,
+	VEHICLE_OBJECTIVE
+};
+
+enum
+{
+	STASH_CAPACITY_CASH,
+	STASH_CAPACITY_MATERIALS,
+	STASH_CAPACITY_WEED,
+	STASH_CAPACITY_COCAINE,
+	STASH_CAPACITY_METH,
+ 	STASH_CAPACITY_PAINKILLERS,
+ 	STASH_CAPACITY_HPAMMO,
+	STASH_CAPACITY_POISONAMMO,
+	STASH_CAPACITY_FMJAMMO,
+	STASH_CAPACITY_WEAPONS
+};
+
+enum
+{
+ 	E_OBJECT_TYPE,
+	E_OBJECT_INDEX_ID,
+	E_OBJECT_EXTRA_ID,
+	E_OBJECT_3DTEXT_ID,
+ 	E_OBJECT_OPENED,
+ 	E_OBJECT_WEAPONID,
+ 	E_OBJECT_AMMO,
+ 	E_OBJECT_FACTION,
+ 	E_OBJECT_X,
+ 	E_OBJECT_Y,
+ 	E_OBJECT_Z
+};
+
+enum
+{
+	E_OBJECT_FURNITURE,
+	E_OBJECT_WEAPON,
+	E_OBJECT_LAND
+};
+
+enum
+{
+	EDIT_FURNITURE_PREVIEW = 1,
+	EDIT_OBJECT_PREVIEW,
+	EDIT_FURNITURE,
+	EDIT_CLOTHING_PREVIEW,
+	EDIT_CLOTHING,
+	EDIT_LAND_OBJECT_PREVIEW,
+	EDIT_LAND_OBJECT,
+	EDIT_LAND_GATE_MOVE
+};
+
+enum
+{
+	DEPLOY_SPIKESTRIP,
+	DEPLOY_CONE,
+	DEPLOY_ROADBLOCK,
+	DEPLOY_BARREL,
+	DEPLOY_FLARE
+};
+
+enum
+{
+ 	BUSINESS_STORE,
+ 	BUSINESS_GUNSHOP,
+ 	BUSINESS_CLOTHES,
+ 	BUSINESS_GYM,
+ 	BUSINESS_RESTAURANT,
+ 	BUSINESS_AGENCY,
+ 	BUSINESS_BARCLUB,
+};
+
+enum
+{
+	ILLEGAL_GUNS,
+	ILLEGAL_DRUGS,
+	ILLEGAL_MATS
+};
+enum
+{
+	FACTION_NONE,
+	FACTION_POLICE,
+	FACTION_MEDIC,
+	FACTION_NEWS,
+	FACTION_GOVERNMENT,
+	FACTION_HITMAN,
+	FACTION_FEDERAL,
+	FACTION_MECHANIC
+};
+
+enum
+{
+	JOB_NONE = -1,
+	JOB_PIZZAMAN,
+	JOB_COURIER,
+	JOB_FISHERMAN,
+	JOB_BODYGUARD,
+	JOB_ARMSDEALER,
+	JOB_MINER,
+	JOB_TAXIDRIVER,
+	JOB_DRUGDEALER,
+	JOB_LAWYER,
+	JOB_DETECTIVE
+};
+
+enum
+{
+	CHECKPOINT_NONE = 0,
+	CHECKPOINT_PIZZA,
+	CHECKPOINT_TEST,
+	CHECKPOINT_MINING,
+	CHECKPOINT_MATS,
+	CHECKPOINT_DRUGS,
+	CHECKPOINT_HOUSE,
+	CHECKPOINT_ROBBERY,
+	CHECKPOINT_ROBBERYBIZ,
+	CHECKPOINT_ROBBERYHOUSE,
+	CHECKPOINT_MISC
+};
+
+enum
+{
+	HANGUP_DROPPED,
+	HANGUP_USER
+};
+
+enum
+{
+	MUSIC_NONE,
+	MUSIC_MP3PLAYER,
+	MUSIC_BOOMBOX,
+	MUSIC_VEHICLE
+};
+
+enum
+{
+	ITEM_WEAPON,
+	ITEM_SELLGUN,
+	ITEM_MATERIALS,
+	ITEM_WEED,
+	ITEM_COCAINE,
+	ITEM_METH,
+	ITEM_PAINKILLERS,
+	ITEM_SEEDS,
+	ITEM_EPHEDRINE,
+	ITEM_CASH,
+	ITEM_HPAMMO,
+	ITEM_BACKPACK,
+	ITEM_POISONAMMO,
+	ITEM_FMJAMMO
+};
+
+enum
+{
+	CAPACITY_MATERIALS,
+	CAPACITY_WEED,
+	CAPACITY_COCAINE,
+	CAPACITY_METH,
+	CAPACITY_PAINKILLERS,
+	CAPACITY_SEEDS,
+	CAPACITY_EPHEDRINE,
+ 	CAPACITY_HPAMMO,
+	CAPACITY_POISONAMMO,
+	CAPACITY_FMJAMMO
+};
+
+enum
+{
+	LIMIT_HOUSES,
+	LIMIT_BUSINESSES,
+	LIMIT_GARAGES,
+	LIMIT_VEHICLES
+};
+
+enum
+{
+	POINT_DRUGFACTORY = 1,
+	POINT_DRUGDEN,
+	POINT_CRACKHOUSE,
+	POINT_AUTOEXPORT,
+	POINT_FUEL,
+	POINT_MATPICKUP1,
+	POINT_MATPICKUP2,
+	POINT_MATFACTORY1,
+	POINT_MATFACTORY2
+};
+
+enum
+{
+	GANGWEAPON_9MM,
+	GANGWEAPON_SDPISTOL,
+	GANGWEAPON_DEAGLE,
+	GANGWEAPON_SHOTGUN,
+	GANGWEAPON_SPAS12,
+	GANGWEAPON_SAWNOFF,
+	GANGWEAPON_TEC9,
+	GANGWEAPON_UZI,
+	GANGWEAPON_MP5,
+	GANGWEAPON_AK47,
+	GANGWEAPON_M4,
+	GANGWEAPON_RIFLE,
+	GANGWEAPON_SNIPER,
+	GANGWEAPON_MOLOTOV
+};
+
+enum
+{
+	TAG_NORMAL,
+	TAG_ADMIN,
+	TAG_HELPER
+};
+
+enum
+{
+	AMMO_HP,
+	AMMO_POISON,
+	AMMO_FMJ
+};
+
+enum
+{
+	AMMOTYPE_NORMAL,
+	AMMOTYPE_HP,
+	AMMOTYPE_POISON,
+	AMMOTYPE_FMJ
+};
+
+enum
+{
+	ZONETYPE_LAND = 1,
+	ZONETYPE_TURF
+};
+
+enum
+{
+	HOSPITAL_COUNTY = 1,
+	HOSPITAL_ALLSAINTS = 2
+};
+
+/* Data Enums */
+
+enum pEnum
+{
+	PlayerText:pText[8],
+ 	pPassword[129],
+	pUsername[MAX_PLAYER_NAME],
+	pID,
+	pLogged,
+	pKicked,
+	pLoginTries,
+	pSetup,
+	pCharName[64], // new character creation
+	pGender,
+	pAge,
+	pSkin,
+	Float:pCameraX,
+	Float:pCameraY,
+	Float:pCameraZ,
+	Float:pPosX,
+	Float:pPosY,
+	Float:pPosZ,
+	Float:pPosA,
+	pInterior,
+	pWorld,
+	pCash,
+	pBank,
+ 	pPaycheck,
+	pLevel,
+	pAdvertWarnings,
+	pEXP,
+	pMinutes,
+	pHours,
+	pAdmin,
+	pDyuze,
+	pDyuzeTimer,
+	pGraffiti,
+	pGraffitiTime,
+	pGraffitiColor,
+	pGraffitiText[64 char],
+	pEditGraffiti,
+	pEditGate,
+	pEditmObject,
+	pAdminName[MAX_PLAYER_NAME],
+	pHelper,
+	Float:pHealth,
+	Float:pArmor,
+	pWarnings,
+	pComserv,
+	pInjured,
+	pRespawnTimeM,
+	pRespawnTimeS,
+	pHospital,
+	Float:pSpawnHealth,
+	Float:pSpawnArmor,
+	pJailType,
+	pJailTime,
+	pNewbieMuted,
+	pHelpMuted,
+	pAdMuted,
+	pLiveMuted,
+	pGlobalMuted,
+	pReportMuted,
+	pReportWarns,
+	pFightStyle,
+	pProductChoose,
+	pRobbingBiz,
+	pAccent[16],
+	pDirtyCash,
+	pPhone,
+	pJob,
+	pSecondJob,
+	pCrimes,
+	pArrested,
+	pWantedLevel,
+	pMaterials,
+	pPot,
+	pCrack,
+	pMeth,
+	pPainkillers,
+	pSeeds,
+	pEphedrine,
+	pMuriaticAcid,
+	pBakingSoda,
+	pCigars,
+	pWalkieTalkie,
+	pChannel,
+	pRentingHouse,
+	pSpraycans,
+	pBoombox,
+	pMP3Player,
+	pPhonebook,
+	pFishingRod,
+	pFishingBait,
+	pFishWeight,
+	pCourierSkill,
+	pFishingSkill,
+	pGuardSkill,
+	pWeaponSkill,
+	pLawyerSkill,
+	pSmugglerSkill,
+	pDetectiveSkill,
+	pToggleTextdraws,
+	pToggleWidescreenMoney, // money hud for widescreen users
+	pToggleOOC,
+	pTogglePhone,
+	pToggleAdmin,
+	pToggleHelper,
+	pToggleNewbie,
+	pToggleWT,
+	pToggleRadio,
+	pToggleVIP,
+	pToggleMusic,
+	pToggleFaction,
+	pToggleGang,
+	pToggleNews,
+	pToggleGlobal,
+	pToggleCam,
+	pToggleHUD,
+	pCarLicense,
+	pWeaponLicense,
+	pVIPPackage,
+	pVIPTime,
+	pVIPCooldown,
+	pWeapons[13],
+	pTempWeapons[13],
+	pAmmo[13],
+	pUnholster, // new holster system
+	pFaction,
+	pFactionRank,
+	pGang,
+	pGangRank,
+	pDivision,
+	pContracted,
+	pContractBy[MAX_PLAYER_NAME],
+	pBombs,
+	pCompletedHits,
+	pFailedHits,
+	pReports,
+	pNewbies,
+	pHelpRequests,
+	pSpeedometer, // (1) KM/H (2) MPH
+	pFactionMod,
+	pGangMod,
+	pBanAppealer,
+	pPotPlanted,
+	pPotTime,
+	pPotGrams,
+	Float:pPotX,
+	Float:pPotY,
+	Float:pPotZ,
+	Float:pPotA,
+	pInventoryUpgrade,
+	pAddictUpgrade,
+	pTraderUpgrade,
+	pAssetUpgrade,
+	pHPAmmo,
+	pPoisonAmmo,
+	pFMJAmmo,
+	pAmmoType,
+	pAmmoWeapon,
+	pDMWarnings,
+	pWeaponRestricted,
+	pReferralUID,
+	pWatch,
+	pGPS,
+	pPrisonedBy[MAX_PLAYER_NAME],
+	pPrisonReason[128],
+	pClothes,
+    pShowLands,
+	pShowTurfs,
+	pWatchOn,
+	pGPSOn,
+	pDoubleXP,
+	pCourierCooldown,
+ 	pPizzaCooldown,
+	pDeathCooldown,
+	pDetectiveCooldown,
+ 	pGasCan,
+ 	pRope,
+ 	pTotalPatients,
+	pTotalFires,
+ 	pBlindfold,
+	pLastReport,
+	pLastNewbie,
+	pLastRequest,
+	pLastPay,
+	pLastRepair,
+	pLastRefuel,
+	pLastDrug,
+	pLastDefend,
+	pLastSell,
+	pLastEnter,
+	pLastPress,
+	pLastDeath,
+	pLastDesync,
+	pLastGlobal,
+	pLastPizza,
+	pLastStuck,
+	pLastUpdate,
+	pLastLoad,
+	pLastBet,
+	pLastClean,
+	pSpectating,
+ 	pAdminDuty,
+	pActiveReport,
+	pHospitalTime,
+	pHospitalType,
+	pInsurance,
+	pListen,
+	pPMListen,
+	pJoinedEvent,
+	pDueling,
+	pEventTeam,
+	pAwaitingClothing,
+	pTutorial,
+	pTutorialTimer,
+	pFreezeTimer,
+	pHelpRequest[128],
+	pAcceptedHelp,
+	pHouseOffer,
+	pHouseOffered,
+	pHousePrice,
+	pGarageOffer,
+	pGarageOffered,
+	pGaragePrice,
+	pBizOffer,
+	pBizOffered,
+	pBizPrice,
+	pVestOffer,
+	pVestPrice,
+	pCarOffer,
+	pCarOffered,
+	pCarPrice,
+	pFactionOffer,
+	pFactionOffered,
+	pGangOffer,
+	pGangOffered,
+	pFriskOffer,
+	pTicketOffer,
+	pTicketPrice,
+	pLiveOffer,
+	pLiveBroadcast,
+	pShakeOffer,
+	pShakeType,
+	pLandOffer,
+	pLandOffered,
+	pLandPrice,
+	pSellOffer,
+	pAllianceOffer,
+	pSellType,
+	pSellExtra,
+	pSellPrice,
+	pDefendOffer,
+	pDefendPrice,
+	pDiceOffer,
+	pSendRob,
+	pDiceBet,
+	pInviteOffer,
+	pInviteHouse,
+	pRobberyOffer,
+	pFurnitureIndex,
+	pFurnitureHouse,
+	pObjectLand,
+	pClothingIndex,
+	pEditType,
+	pEditObject,
+	pCategory,
+	pSelected,
+	pFactionEdit,
+	pPrice,
+	pFurniturePerms,
+	pLandPerms,
+	pPizzas,
+	pPizzaTime,
+	Float:pDistance,
+	pCP,
+	pShipment,
+	pIllegalCargo,
+	pFishTime,
+	pUsedBait,
+	pSmuggleMats,
+	pSmuggleDrugs,
+	pRefuel,
+	pRefuelAmount,
+	pCallLine,
+	pCallStage,
+	Float:pAFKPos[6],
+	pAFK,
+	pAFKTime,
+	pLoopAnim,
+	pDrivingTest,
+	pTestVehicle,
+	pTestCP,
+	pMiningTime,
+	pMiningRock,
+	Text3D:pSpecialTag,
+	pTagType,
+	pVIPColor,
+	pTaxiFare,
+	pTaxiPassenger,
+	pTaxiBill,
+	pTaxiTime,
+	pSkinSelected,
+	pDuty,
+	pMask,
+	pSpeedTime,
+	pBackup,
+	pTazer,
+	pTazedTime,
+	pCuffed,
+	pTied,
+	pDraggedBy,
+	pFirstAid,
+	pDelivered,
+	pPlantedBomb,
+	Float:pBombX,
+	Float:pBombY,
+	Float:pBombZ,
+	pBombObject,
+	pContractTaken,
+	pPage,
+	pSpamTime,
+	pMuted,
+	Text3D:pBoomboxText,
+	pBoomboxPlaced, // BOOMBOX
+	pBoomboxObject,
+	pBoomboxListen,
+	pBoomboxURL[128],
+	Float:pMinX, // LAND CREATION
+	Float:pMinY,
+	Float:pMaxX,
+	Float:pMaxY,
+	Float:plX,
+	Float:plY,
+	Float:plZ,
+	pZoneType,
+	pZonePickups[4],
+	pZoneID,
+	pZoneCreation, //
+	pLandCost,
+	pTurfType,
+	pTurfName[32],
+	pMenuType,
+	pGenre[32],
+	pSubgenre[32],
+	pSearch,
+	pMusicType,
+	pStreamType,
+	pNameChange[MAX_PLAYER_NAME],
+	pFreeNamechange,
+	pChosenLevel,
+	pChosenSkin,
+ 	pPassport,
+	pPassportName[MAX_PLAYER_NAME],
+	pPassportLevel,
+	pPassportSkin,
+	pPassportPhone,
+	pVehicleKeys,
+	pCurrentWeapon,
+	pCurrentAmmo,
+ 	pCurrentVehicle,
+ 	pVehicleCount,
+ 	pACWarns,
+ 	pACTime,
+ 	pACFired,
+ 	pACAmmo,
+ 	pArmorTime,
+ 	pPotObject,
+ 	pPickPlant,
+ 	pPickTime,
+ 	pCookMeth,
+ 	pCookTime,
+ 	pCookGrams,
+ 	pDrugsUsed,
+ 	pDrugsTime,
+ 	pBandana,
+ 	pGangCar,
+ 	pCapturingPoint,
+ 	pCaptureTime,
+ 	Float:pPointX,
+ 	Float:pPointY,
+ 	Float:pPointZ,
+	pWatchingIntro, // Server Intro
+	pLottery,
+	pLotteryB,
+	pHunger,
+	pHungerTimer,
+	pThirst,
+	pThirstTimer,
+
+	Text3D:aMeID,
+	aMeStatus,
+
+ 	pLoginCamera,
+ 	pSmuggleTime,
+ 	pDealerGang,
+ 	pPoisonTime,
+ 	pJetpack,
+	pTextFrom,
+	pWhisperFrom,
+	pMechanicCall,
+	pTaxiCall,
+	pEmergencyCall,
+	pEmergencyType,
+	pEmergency[128],
+	pHurt,
+ 	pClip,
+ 	pReloading,
+ 	pFindTime,
+ 	pFindPlayer,
+ 	pRobCash,
+ 	pLootTime,
+ 	pToggleWhisper,
+ 	pBL,
+	pBackpack,
+	bpWearing,
+	bpCash,
+	bpMaterials,
+	bpPot,
+	bpCrack,
+	bpMeth,
+	bpPainkillers,
+	bpWeapons[15],
+	bpHPAmmo,
+	bpPoisonAmmo,
+	bpFMJAmmo,
+	pPMFrom,
+	pTogglePM,
+	pAcceptedEMS,
+	pDiamonds,
+    pFormerAdmin,
+    pCustomTitle[64],
+	pCustomTColor,
+	pMarriedTo,
+	pMarriedName[MAX_PLAYER_NAME],
+	pMarriageOffer,
+	pRareTime,
+	pEngine,
+	pChatAnim, // - newvars
+	pToolkit,
+	pRobbingHouse,
+	pDeathActor,
+	Text3D:pDeathInfo,
+
+	pFlashlight,
+	pUsedFlashlight,
+
+	// new inventory system
+	pSelectedItem,
+	pSelectedTool,
+	pCheckingInv
+};
+
+enum rEnum
+{
+	rExists,
+	rReporter,
+	rAccepted,
+	rHandledBy,
+	rText[128],
+	rTime
+};
+
+enum eventEnum
+{
+	eReady,
+	eStarted,
+	eLocked,
+	eType, // (1) DM (2) TDM (3) Race
+	eJoinText[128],
+	Float:eHealth,
+	Float:eArmor,
+	Float:ePosX[2],
+	Float:ePosY[2],
+	Float:ePosZ[2],
+	Float:ePosA[2],
+	eInterior,
+	eWorld,
+	eWeapons[5],
+	eSkin[2],
+	eCS,
+	eQS,
+	eHeal,
+	eNext
+};
+
+enum robberyEnum
+{
+	rTime,
+	rPlanning,
+	rStarted,
+	rStolen,
+	rRobbers[MAX_BANK_ROBBERS],
+	rObjects[2],
+	Text3D:rText[5]
+};
+
+enum mEnum
+{
+	Float:mPosX,
+	Float:mPosY,
+	Float:mPosZ,
+	Float:mPosA,
+	mInterior,
+	mWorld
+};
+
+enum hEnum
+{
+	hExists,
+	hID,
+	hMapIcon,
+	hOwnerID,
+	hOwner[MAX_PLAYER_NAME],
+	hType,
+	hPrice,
+	hRentPrice,
+	hLevel,
+	hLocked,
+	hTimestamp,
+	Float:hPosX,
+	Float:hPosY,
+	Float:hPosZ,
+	Float:hPosA,
+	Float:hIntX,
+	Float:hIntY,
+	Float:hIntZ,
+	Float:hIntA,
+	hInterior,
+	hWorld,
+	hOutsideInt,
+	hOutsideVW,
+	hCash,
+	hMaterials,
+	hPot,
+	hCrack,
+	hMeth,
+	hPainkillers,
+	hWeapons[10],
+	hHPAmmo,
+	hPoisonAmmo,
+	hFMJAmmo,
+	hLabels,
+	hPickup,
+	hRobbing,
+	hRobbed,
+	Text3D:hText
+};
+
+enum gEnum
+{
+	gExists,
+	gID,
+	gOwnerID,
+	gOwner[MAX_PLAYER_NAME],
+	gType,
+	gPrice,
+	gLocked,
+	gTimestamp,
+	Float:gPosX,
+	Float:gPosY,
+	Float:gPosZ,
+	Float:gPosA,
+	Float:gExitX,
+	Float:gExitY,
+	Float:gExitZ,
+	Float:gExitA,
+	gWorld,
+	gPickup,
+	Text3D:gText
+};
+enum bEnum
+{
+	bExists,
+	bID,
+	bOwnerID,
+	bOwner[MAX_PLAYER_NAME],
+	bName[56],
+	bMessage[128],
+	bType,
+	bPrice,
+	bEntryFee,
+	bLocked,
+	bTimestamp,
+	Float:bPosX,
+	Float:bPosY,
+	Float:bPosZ,
+	Float:bPosA,
+	Float:bIntX,
+	Float:bIntY,
+	Float:bIntZ,
+	Float:bIntA,
+	bInterior,
+	bWorld,
+	bOutsideInt,
+	bOutsideVW,
+	bCash,
+	bProducts,
+	bPickup,
+	bPrices[25],
+	bMapIcon,
+	bRobbed,
+	bRobbing,
+	Text3D:bText
+};
+
+enum eEnum
+{
+	eExists,
+	eID,
+	eOwnerID,
+	eOwner[MAX_PLAYER_NAME],
+	eName[40],
+	eIcon,
+	eLocked,
+	Float:eRadius,
+	Float:ePosX,
+	Float:ePosY,
+	Float:ePosZ,
+	Float:ePosA,
+	Float:eIntX,
+	Float:eIntY,
+	Float:eIntZ,
+	Float:eIntA,
+	eInterior,
+	eWorld,
+	eOutsideInt,
+	eOutsideVW,
+	eAdminLevel,
+	eFactionType,
+	eVIP,
+	eVehicles,
+	eFreeze,
+	ePassword[64],
+	eLabel,
+	ePickup,
+ 	eMapIconID,
+ 	eMapIcon,
+	Text3D:eText
+};
+
+enum cEnum
+{
+	cExists,
+	cID,
+	cName[32],
+	cModel,
+	cBone,
+	cAttached,
+	Float:cPosX,
+	Float:cPosY,
+	Float:cPosZ,
+	Float:cRotX,
+	Float:cRotY,
+	Float:cRotZ,
+	Float:cScaleX,
+	Float:cScaleY,
+	Float:cScaleZ,
+	cAttachedIndex
+};
+enum vEnum
+{
+	vID,
+	vOwnerID,
+	vOwner[MAX_PLAYER_NAME],
+	vModel,
+	vPrice,
+	vTickets,
+	vLocked,
+	vPlate[32],
+	Float:vHealth,
+	Float:vPosX,
+	Float:vPosY,
+	Float:vPosZ,
+	Float:vPosA,
+	vColor1,
+	vColor2,
+	vPaintjob,
+	vInterior,
+	vWorld,
+	vNeon,
+	vNeonEnabled,
+	vTrunk,
+	vMods[14],
+	vCash,
+	vMaterials,
+	vPot,
+	vCrack,
+	vMeth,
+	vPainkillers,
+	vWeapons[3],
+	vHPAmmo,
+	vPoisonAmmo,
+	vFMJAmmo,
+	vGang,
+	vFactionType,
+	vJob,
+	vRespawnDelay,
+	vObjects[2],
+	vTimer,
+	vRegistered,
+};
+
+enum fEnum
+{
+	fName[48],
+	fShortName[24],
+	fLeader[MAX_PLAYER_NAME],
+	fType,
+	fColor,
+	fRankCount,
+	Float:fLockerX,
+	Float:fLockerY,
+	Float:fLockerZ,
+	fLockerInterior,
+	fLockerWorld,
+	fSkins[MAX_FACTION_SKINS],
+	fPaycheck[MAX_FACTION_RANKS],
+	fTurfTokens,
+	Text3D:fText,
+	fPickup
+};
+
+enum dEnum
+{
+	dExists,
+	dType,
+	Float:dPosX,
+	Float:dPosY,
+	Float:dPosZ,
+	Float:dPosA,
+	dObject
+};
+
+enum lEnum
+{
+	lExists,
+	lID,
+	lOwnerID,
+	lOwner[MAX_PLAYER_NAME],
+	lPrice,
+	Float:lMinX,
+	Float:lMinY,
+	Float:lMaxX,
+	Float:lMaxY,
+	Float:lHeight,
+	Float:lX,
+	Float:lY,
+	Float:lZ,
+	lGangZone,
+	lArea,
+	lLabels,
+ 	Text3D:lText,
+	lPickup
+};
+
+enum gaEnum
+{
+	gSetup,
+	gName[32],
+	gMOTD[128],
+	gLeader[MAX_PLAYER_NAME],
+	gColor,
+	gStrikes,
+	gLevel,
+	gPoints,
+	gTurfTokens,
+	Float:gStashX,
+	Float:gStashY,
+	Float:gStashZ,
+	gStashInterior,
+	gStashWorld,
+	gCash,
+	gMaterials,
+	gPot,
+	gCrack,
+	gMeth,
+	gPainkillers,
+	gHPAmmo,
+	gPoisonAmmo,
+	gFMJAmmo,
+	gSkins[MAX_GANG_SKINS],
+	gWeapons[14],
+	gArmsDealer,
+	gDrugDealer,
+	Float:gArmsX,
+	Float:gArmsY,
+	Float:gArmsZ,
+	Float:gArmsA,
+	Float:gDrugX,
+	Float:gDrugY,
+	Float:gDrugZ,
+	Float:gDrugA,
+	gArmsWorld,
+	gDrugWorld,
+	gDrugPot,
+	gDrugCrack,
+	gDrugMeth,
+	gArmsMaterials,
+	gArmsPrices[12],
+	gDrugPrices[3],
+	gArmsHPAmmo,
+	gArmsPoisonAmmo,
+	gArmsFMJAmmo,
+	Text3D:gText[3],
+	gPickup,
+	gActors[2],
+	gAlliance
+};
+
+enum ptEnum
+{
+	pExists,
+	pName[32],
+	pCapturedBy[MAX_PLAYER_NAME],
+	pCapturedGang,
+	pType,
+	pProfits,
+	pTime,
+	Float:pPointX,
+	Float:pPointY,
+	Float:pPointZ,
+	pPointInterior,
+	pPointWorld,
+	pCaptureTime,
+	pCapturer,
+	Text3D:pText,
+	pPickup
+};
+
+enum tEnum
+{
+	tExists,
+	tName[32],
+	tCapturedBy[MAX_PLAYER_NAME],
+	tCapturedGang,
+	tType,
+	tTime,
+	Float:tMinX,
+	Float:tMinY,
+	Float:tMaxX,
+	Float:tMaxY,
+	Float:tHeight,
+	tGangZone,
+	tArea,
+	tCaptureTime,
+	tCapturer
+};
+
+/* Dynamic Enums */
+
+// Grafitti
+enum graffitiData {
+	graffitiID,
+	graffitiExists,
+	Float:graffitiPos[4],
+	graffitiIcon,
+	graffitiObject,
+	graffitiColor,
+	graffitiText[64]
+};
+
+enum objectData {
+	mobjID,
+	mobjExists,
+	mobjModel,
+	Float:mobjPos[6],
+	mobjInterior,
+	mobjWorld,
+	mobjname,
+	Text3D:mobjname2,
+	mobjObject
+};
+
+enum speedData {
+	speedID,
+	speedExists,
+	Float:speedPos[4],
+	Float:speedRange,
+	Float:speedLimit,
+	speedObject,
+	Text3D:speedText3D,
+	sMapIcon
+};
+
+enum gateData {
+	gateID,
+	gateExists,
+	gateOpened,
+	gateModel,
+	Float:gateSpeed,
+	Float:gateRadius,
+	gateTime,
+	Float:gatePos[6],
+	gateInterior,
+	gateWorld,
+	Float:gateMove[6],
+	gateLinkID,
+	gateFaction,
+	gatePass[32],
+	gateTimer,
+	gateObject
+};
+
+enum houseInt
+{
+	intClass[16],
+	intPrice,
+	intID,
+	Float:intX,
+	Float:intY,
+	Float:intZ,
+	Float:intA
+};
+
+enum garageInt
+{
+	intName[16],
+	intPrice,
+	intID,
+	Float:intPX,
+	Float:intPY,
+	Float:intPZ,
+	Float:intPA,
+	Float:intVX,
+	Float:intVY,
+	Float:intVZ,
+	Float:intVA
+};
+
+enum bizInt
+{
+	intType[24],
+	intPrice,
+	intID,
+	Float:intX,
+	Float:intY,
+	Float:intZ,
+	Float:intA
+};
+
+enum furnitureEnum
+{
+	fCategory[24],
+    fName[32],
+    fModel,
+    fPrice
+};
+
+enum entranceEnum
+{
+	eName[32],
+	eInterior,
+ 	eWorld,
+ 	eMapIcon,
+ 	eFreeze,
+	Float:ePosX,
+	Float:ePosY,
+	Float:ePosZ,
+	Float:ePosA,
+	Float:eIntX,
+	Float:eIntY,
+	Float:eIntZ,
+	Float:eIntA
+};
+
+/* Static Enums */
+
+enum jobEnum
+{
+	jobName[32],
+	Float:jobX,
+	Float:jobY,
+	Float:jobZ
+};
+
+enum FuelEnum {
+	Float:FuelX,
+	Float:FuelY,
+	Float:FuelZ
+};
+
+
+enum atmEnum
+{
+	Float:atmX,
+	Float:atmY,
+	Float:atmZ,
+	Float:atmA
+};
+
+enum fireEnum
+{
+ 	fireIndex,
+ 	Float:fireX,
+ 	Float:fireY,
+ 	Float:fireZ,
+ 	Float:fireA,
+};
+
+/* Other Enum */
+
+enum clothingEnum
+{
+	clothingType[20],
+	clothingName[32],
+	clothingModel,
+	clothingBone
+};
+
+enum bizInts
+{
+	intName[32],
+	intID,
+	Float:intX,
+	Float:intY,
+	Float:intZ,
+	Float:intA
+};
+
+enum intEnum
+{
+    intName[32],
+    intID,
+    Float:intX,
+    Float:intY,
+    Float:intZ,
+    Float:intA
+}
+
+
+enum radioEnum
+{
+	rGenre[32],
+	rSubgenre[32]
+};
+
+enum zoneEnum
+{
+	zoneName[32],
+	Float:zoneMinX,
+	Float:zoneMinY,
+	Float:zoneMinZ,
+	Float:zoneMaxX,
+	Float:zoneMaxY,
+	Float:zoneMaxZ
+};

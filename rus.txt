@@ -1,0 +1,213 @@
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\YSI\internal\y_version.inc(261) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\YSI\y_iterate.inc(687) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\YSI\y_iterate.inc(808) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\sscanf2.inc(149) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\sscanf2.inc(193) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(319) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(415) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(438) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(498) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(559) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(739) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(743) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(840) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(862) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(887) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(906) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\mSelection.inc(1052) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(372) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(423) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(423) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(423) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(474) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(525) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(539) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(540) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(541) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(542) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(543) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(567) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(567) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(567) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(580) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(580) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(580) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(583) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(647) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(665) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(718) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(808) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(858) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(936) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(984) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\callbacks.inc(1149) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(957) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(994) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1175) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1555) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1555) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1555) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1608) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1608) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1608) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1619) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1619) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1619) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1698) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1698) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1698) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1698) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "angle" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1700) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "id" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1709) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1709) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1709) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1709) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "angle" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1720) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1720) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1720) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1720) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "angle" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1722) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "id" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1748) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1748) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1765) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1765) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1771) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1771) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1885) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1885) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1904) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1904) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1911) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(1911) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2124) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2128) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2132) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2212) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2218) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2222) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2265) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2416) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2416) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2416) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2487) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2499) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "amount" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2563) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2563) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2563) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2624) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2635) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2690) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2694) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2816) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2867) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2867) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2867) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2901) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(2937) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "amount" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3087) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3087) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3087) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3087) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3319) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3319) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3319) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3319) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3385) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3385) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3385) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3465) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3465) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3465) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3580) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(3785) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4104) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4104) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4104) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4116) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4116) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4116) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4118) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4139) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4170) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4186) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4214) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4235) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4254) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4348) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4348) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4348) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4469) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4469) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4469) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4581) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4685) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "vehicleid" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(4998) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5018) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5064) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5112) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5161) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5172) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5191) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5218) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5235) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5255) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5267) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "angle" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5373) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5373) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5373) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5418) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\weapon-config-old.inc(5428) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(115) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(116) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(117) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(138) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(148) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(180) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(210) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(241) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(314) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(320) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(427) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\selection.inc(432) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "index" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(65) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(100) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(100) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(100) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(124) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(124) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(124) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(131) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(155) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(155) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(155) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(231) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(232) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\Windows\maindir\Projects\SA-MP\[0.3.DL] Hood RP\pawno\include\tp.inc(233) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(109) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "connectionID"
+modules/core/dealership.pwn(111) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "i" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(112) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "connectionID"
+modules/core/dealership.pwn(141) : îøèáêà 047: ðàçìåðû ìàññèâîâ íå ñîâïàäàþò èëè ðàçìåð öåëåâîãî ìàññèâà ñëèøêîì ìàë
+modules/core/dealership.pwn(151) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "hMapIcon"
+modules/core/dealership.pwn(156) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(156) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(156) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(156) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "angle" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(161) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "connectionID"
+modules/core/dealership.pwn(173) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "houseid"
+modules/core/dealership.pwn(174) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "houseid"
+modules/core/dealership.pwn(180) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "x" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(180) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "y" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(180) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "z" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(180) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "a" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+modules/core/dealership.pwn(182) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "PlayerInfo"
+modules/core/dealership.pwn(182) : ïðåäóïðåæäåíèå 215: âûðàæåíèå íå èìååò ýôôåêòà
+modules/core/dealership.pwn(182) : îøèáêà 001: îæèäàëñÿ òîêåí ";", íî íàéäåí "]"
+modules/core/dealership.pwn(182) : îøèáêà 029: íåïðàâèëüíîå âûðàæåíèå, ïðèíÿò íîëü
+modules/core/dealership.pwn(182) : ôàòàëüíàÿ îøèáêà 107: ñëèøêîì ìíîãî îøèáîê íà îäíîé ñòðîêå
+
+Êîìïèëÿöèÿ îñòàíîâëåíà.
+
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+
+
+Îøèáîê:11.
